@@ -36,7 +36,7 @@ main{max-width:460px;margin:0 auto;padding:14px 14px 104px}
 .cell.rec{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold),0 0 18px #f2c14e88;animation:pulse 1.6s ease-in-out infinite}
 .cell.safe{background:transparent;border-color:transparent;box-shadow:none;animation:pop .3s}
 .cell.mine{background:transparent;border-color:transparent;box-shadow:none;animation:pop .3s}
-.cell.ghost{opacity:.9}
+.cell.ghost{opacity:.9}.cell svg{width:134%!important;height:134%!important;max-width:none;flex:none}.cell.safe,.cell.mine{overflow:visible}
 .cell:focus-visible,.btn:focus-visible,.arr:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 @keyframes pulse{50%{box-shadow:0 0 0 2px var(--gold),0 0 28px #f2c14ecc}}
 @keyframes pop{0%{transform:scale(.4);opacity:.3}60%{transform:scale(1.18)}100%{transform:scale(1);opacity:1}}
